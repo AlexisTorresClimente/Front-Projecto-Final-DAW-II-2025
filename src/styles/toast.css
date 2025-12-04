@@ -1,0 +1,64 @@
+.Toastify__toast {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+}
+.Toastify__toast-icon {
+    width: 24px;
+    height: 24px;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.Toastify__toast-text {
+    flex-grow: 1;
+    word-wrap: break-word;
+}
+
+.Toastify__toast:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+/* Error */
+.Toastify__toast--error {
+    border: 1px solid  var(--incorrecto);
+    background: var(--incorrecto-fondo);
+    color: var(--incorrecto);
+}
+
+
+.Toastify__toast--error:focus {
+    outline: 2px solid var(--incorrecto);
+}
+/* Success */
+.Toastify__toast--success {
+    border: 1px solid  var(--correcto);
+    background: var(--correcto-fondo);
+    color: var(--correcto);
+}
+
+.Toastify__toast--success:focus {
+    outline: 2px solid var(--correcto);
+}
+
+/* Warning */
+.Toastify__toast--warning {
+    border: 1px solid var(--warning);
+    background: var(--warning-fondo);
+    color: var(--warning);
+}
+
+.Toastify__toast--warning:focus {
+    outline: 2px solid var(--warning);
+}
+
+.Toastify__toast--exit {
+    opacity: 0;
+    transform: translateY(-20px);
+}

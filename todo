@@ -1,0 +1,43 @@
+#Codigo TODO FRONT END
+
+# General
+    # Diseño
+    - [X] Seleccionar Paleta Colores.
+    - [X] Diseñar boceto básico html.
+    - [X] Estructuramiento de la aplicación en función del backend (React Router).
+# Código
+    # Conexion Front/Back
+    - [X] Crear conexiones para cada endpoint de la API.
+        - [X] Dimensiones
+        - [X] Usuarios
+            - ~~[ ] Pendiente Registro de trabajadores por admins~~
+        - [X] Paquetes
+        - [X] Envios
+        - [X] Direcciones
+    - [X] Creación componentes
+        - [X] Usuarios.
+            - [X] Formularios Sesion
+            - [X] Perfil Usuario
+        - [X] Envios.
+            - [X] Barra Busqueda por ID
+            - [X] Pagina General de Paquete
+                - [X] Extructura Basica
+                - [X] Visualizacion Tracking
+        - [X] Paquetes
+            - [X] Estructura Basica
+            - [X] Formularios
+            - [X] Comporbaciones
+                - [X] Usuario por ID
+                - [X] Usuario por datos
+        
+    # Generación Impresión pegatina Paquete
+    - [X] Página html diseñada para ser imprimida con los datos del Back (QR o Código de barras, información básica ...)
+    ~~# Creacion de la PWA (Progressive Web App)~~
+    - ~~[ ] Crear PAW para Android~~
+        - ~~[ ] Crear un icono para la app~~ 
+        - ~~[ ] Configuar PWA~~
+        - ~~[ ] Asegurarse de que la app se puede descargar por navegador~~
+    - ~~[ ]  Crear un APK~~
+# Investigación
+    - [X] Forma de acceder a la cámara del Teléfono para escanear QR
+    - [X] Transformar la página web en una APP (En vez de usar el app desde un navegador en el móvil)

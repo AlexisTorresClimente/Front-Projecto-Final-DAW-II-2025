@@ -1,0 +1,178 @@
+.zona-sesiones {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    min-width: 400px;
+    background-color: var(--background-color);
+
+    & .div-formulario {
+        display: flex;
+        flex-direction: column;
+        width: 50%;
+        align-items: flex-end;
+
+        & form {
+            margin-top: 0;
+            width: 50%;
+        }
+
+        & .embellezedor {
+            width: 50%;
+            display: flex;
+            flex-direction: row-reverse;
+            align-items: center;
+            background-color: var(--resaltar);
+            margin: 0;
+
+            & img {
+                width: 20px;
+                height: 20px;
+            }
+        }
+    }
+
+    & .diseño-embellecimiento {
+        display: flex;
+        flex-direction: column;
+        width: 50%;
+        align-items: flex-start;
+
+        & .texto {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 1em;
+        }
+
+        & img {
+            width: 50%;
+            height: auto;
+        }
+    }
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 30px;
+
+    & input {
+        margin-bottom: 10px;
+        padding: 10px;
+        font-size: 16px;
+    }
+}
+
+.registro,
+.login {
+    width: 20%;
+    height: 500px;
+    background-color: var(--darker-background-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    &>button {
+        margin-bottom: 20px;
+    }
+}
+
+.login>button {
+    margin-bottom: 40px;
+}
+
+.registro {
+    &>.botones {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-bottom: 20px;
+        padding-bottom:25px;
+    }
+}
+
+.label-sesiones {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    & img {
+        margin-bottom: 10px;
+    }
+
+    & input {
+        font-size: 14px;
+        width: 200px;
+        border: none;
+        background-color: var(--darker-background-color);
+        border-bottom: 1px solid black;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .zona-sesiones {
+        flex-direction: column;
+        min-width: auto;
+        height: auto;
+        padding: 1em;
+
+        & .div-formulario,
+        & .diseño-embellecimiento {
+            width: 100%;
+            align-items: center;
+
+            & form {
+                width: 100%;
+            }
+
+            & .embellezedor {
+                width: 100%;
+            }
+        }
+
+        & .diseño-embellecimiento img {
+            display: none;
+        }
+    }
+
+    .registro,
+    .login {
+        width: 90%;
+        height: auto;
+        padding: 1em;
+        margin-bottom: 1em;
+    }
+
+    .perfil-usuario {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto auto;
+
+        & .uno,
+        & .dos {
+            width: 100%;
+        }
+
+        & .direcciones .btn-añadir-direccion {
+            width: 90%;
+        }
+
+        & .direcciones .direccion-guarda {
+            width: 90%;
+        }
+    }
+
+    .label-sesiones {
+        flex-direction: row;
+
+        & input {
+            width: 100%;
+        }
+    }
+}

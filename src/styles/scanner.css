@@ -1,0 +1,239 @@
+/* Full page layout */
+.scanner-camera {
+    width: 100%;
+    max-width: 400px;
+}
+
+#html5qr-code-full-region {
+    width: 100%;
+    min-height: 300px;
+}
+
+.body-scanner {
+    position: relative;
+    display: grid;
+    height: 90vh;
+    gap: 10px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr;
+}
+
+button.selected {
+    background-color: #0056b3 !important;
+    color: white !important;
+    border: 2px solid #0056b3 !important;
+}
+
+.body-scanner .botones-entregas {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.body-scanner .botones-entregas button {
+    width: 50%;
+    height: 40%;
+    font-size: 16px;
+    font-weight: bold;
+    color: #0056b3;
+    background-color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border: 2px solid #0056b3;
+}
+
+.body-scanner .botones-entregas button:hover {
+    background-color: #0056b3;
+    color: white;
+}
+
+.body-scanner .boton-transito {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.body-scanner .boton-transito button {
+    width: 50%;
+    height: 85%;
+    font-size: 16px;
+    font-weight: bold;
+    color: #0056b3;
+    background-color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    border: 2px solid #0056b3;
+}
+
+.body-scanner .boton-transito button:hover {
+    background-color: #0056b3;
+    color: white;
+}
+
+.scanner {
+    grid-column: 1 / -1;
+    /* spans all columns */
+    grid-row: 2 / 3;
+    /* middle row */
+    justify-self: center;
+    align-self: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    width: 50%;
+    height: 100%;
+    min-height: 300px;
+}
+
+/* Scanner camera section */
+.scanner-camera {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* QR code scanner region */
+#html5qr-code-full-region {
+    width: 100% !important;
+    height: 100% !important;
+    /* <- Asegura que tenga altura */
+    min-height: 300px;
+    /* <- Esto es clave */
+    display: block !important;
+}
+
+/* Hide unnecessary elements */
+#html5qr-code-full-region__header_message,
+#html5qr-code-full-region__dashboard_section_csr>span,
+#html5-qrcode-button-camera-start {
+    display: none !important;
+}
+
+/* Center the 'Stop Scanning' button */
+#html5-qrcode-button-camera-stop {
+    margin-top: 10px;
+    background: #ff4b4b;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+#html5-qrcode-button-camera-stop:hover {
+    background: #d43f3f;
+}
+
+/* Optional: Toast container */
+.Toastify {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 9999;
+}
+
+@media (max-width: 768px) {
+
+    html,
+    body {
+        overflow: hidden;
+        height: 100%;
+    }
+
+    .scanner {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        align-self: center;
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        width: 100%;
+        max-width: 400px;
+        height: 40%;
+        overflow: hidden;
+    }
+
+    .body-scanner {
+        height: 100vh;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+    }
+
+    .body-scanner .botones-entregas {
+        padding-top: 20px;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .body-scanner .botones-entregas button {
+        width: 45%;
+        height: 100px;
+        font-size: 16px;
+        font-weight: bold;
+        color: #0056b3;
+        background-color: white;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+        border: 2px solid #0056b3;
+    }
+
+    .body-scanner .boton-transito {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+        gap: 10px;
+        padding-bottom: 20px;
+    }
+
+    .body-scanner .boton-transito button {
+        width: 50%;
+        height: 100px;
+        font-size: 16px;
+        font-weight: bold;
+        color: #0056b3;
+        background-color: white;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+        border: 2px solid #0056b3;
+    }
+
+    .scanner {
+        display: flex;
+        justify-self: center;
+        align-self: center;
+        flex-direction: column;
+        align-items: center;
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.2);
+        text-align: center;
+        width: 80%;
+        height: 40%;
+        overflow: hidden;
+    }
+}

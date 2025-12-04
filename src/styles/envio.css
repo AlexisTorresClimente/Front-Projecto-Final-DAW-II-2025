@@ -1,0 +1,177 @@
+.paquete {
+  height: 90vh;
+  background-color: #f7f9fc;
+  display: flex;
+  flex-direction: row;
+}
+
+.paquete .informacion {
+  display: flex;
+  flex-direction: column;
+  justify-content:flex-start;
+  align-items: center;
+  height: 100%;
+  width: 50%;
+  padding-left: 2rem;
+}
+
+.informacion > div {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width: 100%;
+  
+  padding: 1.5rem;
+  border: 2px solid black;
+  border-radius: 8px;
+  background-color: var(--secondary-color);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.informacion h3 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.informacion h2 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+.informacion p {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  word-break: break-word;
+}
+
+
+.paquete .tracking {
+  padding-top: 1rem;
+  flex: 1;
+  overflow-y: auto;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.tracking .direccion-tracking {
+  background-color: #fff;
+}
+
+.contenedor-datos {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  width:90%;
+  padding: 1.5rem;
+  background-color: #fff;
+}
+
+.contenedor-datos .titulo {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.contenedor-datos .estado {
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.contenedor-datos .fecha {
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.contenedor-datos .descripcion {
+  font-size: 0.9rem;
+  color: #333;
+}
+
+.informacion_sin_sesion {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  height: 100%;
+  font-size:1.5rem;
+}
+
+/* Responsive Layout */
+@media (max-width: 768px) {
+  .paquete {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .paquete .informacion,
+  .paquete .tracking {
+    width: 100%;
+  }
+
+  .informacion > div {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .paquete {
+    flex-direction: column;
+    height: auto;
+    padding: 1rem;
+    gap: 1.5rem;
+  }
+
+  .paquete .informacion,
+  .paquete .tracking {
+    width: 100%;
+    padding: 0;
+  }
+
+  .paquete .informacion {
+    padding-left: 0;
+    align-items: flex-start;
+  }
+
+  .informacion > div {
+    width: 100%;
+    padding: 1rem;
+    font-size: 0.95rem;
+  }
+
+  .informacion h2,
+  .informacion h3 {
+    font-size: 1rem;
+    text-align: left;
+  }
+
+  .informacion p {
+    font-size: 0.95rem;
+  }
+
+  .contenedor-datos {
+    padding: 1rem;
+    width: 100%;
+    font-size: 0.9rem;
+  }
+
+  .contenedor-datos .titulo {
+    font-size: 1rem;
+  }
+
+  .contenedor-datos .fecha,
+  .contenedor-datos .descripcion,
+  .contenedor-datos .estado {
+    font-size: 0.9rem;
+  }
+
+  .informacion_sin_sesion {
+    width: 100%;
+    font-size: 1.2rem;
+    padding: 1rem;
+    text-align: center;
+  }
+}

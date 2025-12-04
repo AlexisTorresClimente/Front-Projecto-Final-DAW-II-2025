@@ -1,0 +1,430 @@
+.perfil-usuario{
+    height: 90vh;
+    display: flex;
+    flex-direction: row;
+}
+
+aside{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    width: 20%;
+}
+
+.botones-aside{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    height: 20%;
+    width: 100%;
+}
+
+.botones-aside button{
+    width: 80%;
+    height: 25%;
+    background-color: var(--tertiary-color);
+    color: black;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.botones-aside .seleccionada {
+    background-color: var(--secondary-color);
+    color: black;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+.aside-contenido{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 80%;
+    width: 100%;
+}
+
+
+.aside-contenido img {
+    width: 90%;
+    aspect-ratio: 1 / 1;
+    height: auto;
+
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid var(--secondary-color);
+    background: #ffffff;
+}
+
+.aside-contenido  h1 {
+    font-size: 1.5rem;
+    margin: 0.5rem 0 0.2rem 0;
+    font-weight: 600;
+    color: #222;
+    text-align: center;
+}
+
+.aside-contenido p {
+    font-size: 1rem;
+    color: #555;
+    text-align: center;
+    margin: 0;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 80%;
+}
+
+main h2{
+    height: 10%;
+    width: 100%;
+    font-size: 2rem;
+    font-weight: 600;
+    color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+main .contenido{
+    position: relative; 
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content:center;
+    height: 90%;
+    width: 100%;
+    overflow-y: auto;
+    flex-grow: 0;
+    gap: 1rem;
+}
+
+/*------------------------------------------------*/
+.pedido {
+    background: #f9f9f9;
+    width: 25%;
+    height: 33%;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    transition: box-shadow 0.2s, border-color 0.2s;
+    align-items: center;
+}
+
+.pedido:hover {
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    border-color: var(--secondary-color);
+}
+
+.pedido h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.2rem;
+    color: #222;
+}
+
+.pedido p {
+    margin: 0.2rem 0;
+    color: #444;
+    font-size: 1rem;
+}
+
+.pedido button {
+    align-self: center;
+    margin-top: 0.5rem;
+    padding: 0.5rem 1.2rem;
+    background-color: var(--tertiary-color);
+    color: #000;
+    border: 1px solid #333;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.pedido button:hover {
+    background-color: #ccc;
+}
+
+
+
+/*------------------------------------------------*/
+
+.direccion {
+    margin-top: 2rem;
+    display: flex;
+    height: 15%;
+    width: 25%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #f7f7f7;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 1rem;
+    cursor: pointer;
+    transition: box-shadow 0.2s, border-color 0.2s;
+}
+
+.direccion:hover {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border-color: var(--secondary-color);
+}
+
+.direccion h3 {
+    margin: 0 0 0.5rem 0;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.direccion p {
+    margin: 0.2rem 0;
+    color: #555;
+    font-size: 0.95rem;
+}
+
+.sin-direcciones {
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 70vh;
+    width: 100%;
+    padding: 2rem;
+    box-sizing: border-box;
+}
+
+.sin-direcciones .pack {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    max-width: 400px;
+}
+
+.sin-direcciones .pack label {
+    font-size: 1rem;
+    color: #333;
+    text-align: center;
+}
+
+.sin-direcciones .pack input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    background-color: var(--tertiary-color);
+    color: #000;
+    border: 1px solid #333;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.sin-direcciones .pack input:read-only {
+    background-color: #e9ecef;
+    color: #888;
+    cursor: not-allowed;
+    border-color: #ccc;
+}
+
+.sin-direcciones button {
+    margin-top: 1.5rem;
+    width: 100%;
+    max-width: 200px;
+    padding: 0.75rem;
+    background-color: var(--tertiary-color);
+    color: #000;
+    border: 1px solid #333;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.sin-direcciones button:hover {
+    background-color: #ccc; /* or darken(var(--tertiary-color)) */
+}
+
+
+.boton-nueva-direccion{
+    position:absolute;
+    bottom: -255;
+    right: 200;
+    width: 200px;
+    height: 20px;
+
+    background-color: var(--tertiary-color);
+    color: #000;
+    border: 1px solid #333;
+    border-radius: 5px;
+}
+
+.boton-eliminar{
+    margin-top: 1rem;
+    background-color: var(--tertiary-color);
+    color: #000;
+    border: 1px solid #333;
+    border-radius: 5px;
+}
+/*------------------------------------------------*/
+
+.formulario-informacion {
+    height: 95%;
+    display: flex;
+    flex-direction: row;
+    gap: 2rem;
+    width: 80%;
+
+    border-radius: 10px;
+
+}
+
+form > .pack{
+    display: flex;
+    flex-direction: column;
+    width: 33%;
+    height: 100%;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.formulario-informacion h2 {
+    font-size: 1.2rem;
+    color: #222;
+    margin-bottom: 1rem;
+    margin-top: 0;
+    font-weight: 600;
+}
+
+.formulario-informacion label {
+    font-size: 1rem;
+    color: #333;
+    margin-bottom: 0.3rem;
+    margin-top: 0.7rem;
+    display: block;
+}
+
+.formulario-informacion input {
+    width: 100%;
+    padding: 0.7rem 1rem;
+    margin-bottom: 0.5rem;
+    background-color: var(--tertiary-color);
+    color: #000;
+    border: 1px solid #333;
+    border-radius: 6px;
+    font-size: 1rem;
+    box-sizing: border-box;
+}
+
+.formulario-informacion button[type="submit"] {
+    margin-top: 1.5rem;
+    width: 100%;
+    padding: 0.9rem;
+    background-color: var(--secondary-color);
+    color: #000;
+    border: 1px solid #333;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.formulario-informacion button[type="submit"]:hover {
+    background-color: #ccc;
+}
+
+.pack-contraseña,
+.pack-telefono,
+.pack-datos {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+}
+
+.submit-button{
+    padding: 0.5rem;
+    background-color: var(--tertiary-color);
+    color: #000;
+    border: 1px solid #333;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    position: absolute;
+    left: 60%;
+    bottom: 1rem;
+    transform: translateX(-50%);
+}
+
+
+
+
+@media (max-width: 768px) {
+    .perfil-usuario {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }   
+
+    aside {
+        width: 25%;
+        height: auto;
+        flex-direction: row;
+    }
+
+    aside img{
+        display: none;
+    }
+
+    aside .aside-contenido {
+        padding-top: 1em;
+        width: 100%;
+        align-items: center;
+    }
+
+    .aside-contenido h1 {
+        font-size: 1.2rem;
+    }
+
+    .aside-contenido p {
+        font-size: 0.8rem;
+    }
+
+    .botones-aside {
+        display: none;
+    }
+
+    main {
+        width: 100%;
+    }
+
+    .pedido, .direccion {
+        width: 90%;
+        height: auto;
+    }
+
+    .formulario-informacion {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    form > .pack {
+        width: 100%;
+    }
+}
